@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Continuous Agentic Process Optimization (CAPO): An outcome-first reference architecture for evidence-linked execution, governed learning, and enterprise accountability"
+authors:
+  - family-names: Siddiqui
+    given-names: Dato Arif
+version: "3.0"
+date-released: 2026-11-25
+publisher:
+  name: AIExecHub
+url: "https://www.aiexechub.com/research/continuous-agentic-process-optimization"
+license: CC-BY-4.0
+type: generic
+keywords:
+  - agentic BPM
+  - framed autonomy
+  - design science
+  - outcome contract
+  - evidence provenance
+  - operational memory
+  - governed strategy evolution
+  - enterprise AI
+  - CAPO
+abstract: >-
+  Agentic AI challenges the assumption that enterprise applications must
+  prescribe a complete execution sequence before work begins. CAPO proposes an
+  outcome-first reference architecture — the Outcome Contract, Verified
+  Experience Record and Governed Improvement Proposal — linking delegated
+  intent, independently assessed outcomes, reusable learning and authorised
+  change in one traceable system of records. Published as an open working
+  draft, open for collaboration from December 2026 to May 2027.
+notes: "Research Draft 3.0, Open Collaboration Edition. Conceptual design-science working paper; not peer reviewed."
+# doi: 10.5281/zenodo.XXXXXXX   <-- uncomment and fill in once Zenodo issues the DOI
