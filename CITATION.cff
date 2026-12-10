@@ -30,4 +30,4 @@ abstract: >-
   change in one traceable system of records. Published as an open working
   draft, open for collaboration from December 2026 to May 2027.
 notes: "Research Draft 3.0, Open Collaboration Edition. Conceptual design-science working paper; not peer reviewed."
-# doi: 10.5281/zenodo.XXXXXXX   <-- uncomment and fill in once Zenodo issues the DOI
+doi: 10.5281/zenodo.25043620

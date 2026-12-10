@@ -4,9 +4,9 @@
 
 Dato Arif Siddiqui · AIExecHub · Research Draft 3.0, Open Collaboration Edition (November 2026)
 
-<!-- DOI badge goes here once Zenodo issues it:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25043620.svg)](https://doi.org/10.5281/zenodo.25043620)
+
+Archived on Zenodo: https://zenodo.org/records/25043621
 
 > **Guiding principle: Define the outcome, not the workflow.**
 
@@ -35,9 +35,7 @@ Workstreams: Literature & positioning · Schemas & specification · Simulation &
 
 Siddiqui, A. (2026). *Continuous Agentic Process Optimization (CAPO): An outcome-first reference architecture for evidence-linked execution, governed learning, and enterprise accountability.* Research Draft 3.0, Open Collaboration Edition. AIExecHub.
 
-<!-- Once the DOI is issued, cite it as:
-Siddiqui, A. (2026). Continuous Agentic Process Optimization (CAPO) (Version 3.0) [Working paper]. AIExecHub. https://doi.org/10.5281/zenodo.XXXXXXX
--->
+Please cite using the DOI: Siddiqui, A. (2026). *Continuous Agentic Process Optimization (CAPO): An outcome-first reference architecture for evidence-linked execution, governed learning, and enterprise accountability* (Version 3.0) [Working paper]. AIExecHub. https://doi.org/10.5281/zenodo.25043620
 
 GitHub users: see `CITATION.cff` for machine-readable citation metadata.
 
